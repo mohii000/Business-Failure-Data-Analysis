@@ -1,0 +1,5 @@
+📊Business Failure Data Analysis
+This project focuses on analyzing business failure data over the past decade to identify key patterns, trends, and risk factors that lead to business closures. The main objective is to support better decision-making and risk management strategies.
+The data was extracted using SQL and then preprocessed in Excel to handle missing values, clean inconsistencies, and prepare it for analysis. After data preparation, Power BI was used to create interactive dashboards that visually represent important insights such as failure trends, industry-wise risks, and time-based patterns.
+Various statistical techniques were applied to understand correlations and identify the major factors influencing business failures. The dashboards help users easily explore the data and gain meaningful insights through clear visual storytelling.
+Overall, this project demonstrates skills in data analysis, data cleaning, visualization, and business intelligence tools to transform raw data into actionable insights.
